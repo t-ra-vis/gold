@@ -3,88 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0d2820">
-  <meta name="description" content="車と愛犬と、日々の暮らし。トラヴィスの日常と雑談のページ。">
-  <title>TRAVIS｜これが、おれの普段の生活。</title>
+  <meta name="theme-color" content="#c2e2fc">
+  <meta name="description" content="元居酒屋店員のトラヴィス。愛車と愛犬の話をトークで自己紹介。LINEでは普段の話や競艇の予想と結果を配信。20歳未満は不可。">
+  <title>トラヴィス｜トークで自己紹介</title>
   <style>
-:root{color-scheme:dark;--forest:#0d2820;--paper:#f4f0e6;--line:#06c755;--serif:"Yu Mincho","Hiragino Mincho ProN","Hiragino Mincho Pro","Noto Serif JP",serif;--sans:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080f0c;color:var(--paper);font:16px var(--sans);-webkit-text-size-adjust:100%}a{color:inherit}figure,p,h1,h2{margin:0}img{width:100%;height:100%;display:block;object-fit:cover}a:focus-visible{outline:3px solid #fff;outline-offset:5px}.page{max-width:600px;margin:0 auto;background:var(--forest)}.signature{text-align:center;padding:25px 20px 18px}.signature a{font:500 19px/1.4 var(--serif);letter-spacing:.32em;text-indent:.32em;text-decoration:none}.opening{text-align:center;padding:42px 20px 44px}.opening h1{font:500 clamp(42px,11.1vw,65px)/1.55 var(--serif);letter-spacing:-.035em}.opening p{margin-top:28px;font:400 clamp(20px,5.7vw,29px)/1.8 var(--serif);letter-spacing:.02em}.car-album{padding:0 16px}.car-album figure,.daily figure{position:relative}.lm-photo{width:100%;aspect-ratio:1.3}.lm-photo img{object-position:50% 39%}.seat-photo{width:55%;aspect-ratio:1/1.18;margin:24px 0 0 10px}.daily{padding:40px 16px 0}.daily h2{text-align:center;font:500 clamp(36px,10vw,53px)/1.4 var(--serif);letter-spacing:.07em}.daily h2:after{content:"";display:block;width:42px;height:1px;margin:16px auto 30px;background:var(--paper)}.dog-photo{width:65%;aspect-ratio:1.15;margin-left:auto}.home-photo{width:92%;aspect-ratio:1.3;margin-top:24px}figcaption{position:absolute;right:7px;bottom:7px;background:#0009;padding:3px 5px;color:white;font:11px/1.4 var(--sans);letter-spacing:.025em}.contact{padding:32px 20px 28px}.line-button{position:relative;display:flex;align-items:center;justify-content:center;min-height:64px;padding:16px 52px;background:var(--line);border-radius:18px;color:white;text-decoration:none;font:800 clamp(23px,6.4vw,34px)/1.25 var(--sans);letter-spacing:.025em}.line-button svg{position:absolute;right:20px;width:25px;height:24px;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;fill:none}.contact p{text-align:center;font-size:12px;line-height:1.8;margin-top:12px}.small-only{display:none}@media(min-width:600px){.opening{padding-top:54px;padding-bottom:54px}.car-album,.daily{padding-left:26px;padding-right:26px}.seat-photo{margin-top:32px}.contact{padding-left:28px;padding-right:28px}}@media(max-width:359px){.opening{padding-top:28px}.opening h1{font-size:39px}.opening p{font-size:20px}.contact{padding-left:16px;padding-right:16px}.small-only{display:block}.line-button{font-size:23px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* Approved private-album composition; no band or menu in the header. */
-.page{max-width:440px;container-type:inline-size}
-.signature{height:14.4cqw;padding:0;display:flex;align-items:center;justify-content:center}
-.signature a{font-size:4.8cqw;line-height:1;letter-spacing:.32em}
-.opening{padding:8.5cqw 3cqw 10cqw}
-.opening h1{font-size:13cqw;line-height:1.38;letter-spacing:-.035em;font-weight:500}
-.opening p{font-size:5.4cqw;line-height:1.6;margin-top:6cqw;letter-spacing:.02em}
-.car-album{padding:0 3cqw}
-.lm-photo{aspect-ratio:408/266}
-.lm-photo img{object-position:center}
-.seat-photo{width:52%;aspect-ratio:213/251;margin:6cqw 0 0 3cqw}
-.seat-photo img{object-position:center}
-.daily{padding:10cqw 3cqw 0}
-.daily h2{font-size:11.3cqw;line-height:1.4;letter-spacing:.07em}
-.daily h2:after{width:10cqw;margin:3.5cqw auto 7.5cqw}
-.dog-photo{width:65%;aspect-ratio:264/190;margin-left:auto}
-.dog-photo img{object-position:50% 55%}
-.home-photo{width:90%;aspect-ratio:367/248;margin-top:6cqw}
 :root{
-  --banner-height:clamp(48px,12.5vw,52px);
-  --banner-bottom:calc(12px + env(safe-area-inset-bottom,0px));
-  --banner-space:calc(var(--banner-height) + var(--banner-bottom) + 14px);
+  --sky:#c1e2fd;--ink:#191919;--mint:#c2fb94;
+  --safe:calc(12px + env(safe-area-inset-bottom,0px));
+  --banner-space:calc(78px + var(--safe));
+  --width:480px;
 }
-html{scroll-padding-bottom:var(--banner-space)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#e0effa;font:500 16px/1.48 -apple-system,BlinkMacSystemFont,"Hiragino Maru Gothic ProN","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}
+.page{
+  max-width:var(--width);margin:auto;container-type:inline-size;
+  background:
+    radial-gradient(ellipse 26% 5% at 6% 12%,#ffffff70,transparent),
+    radial-gradient(ellipse 34% 6% at 95% 24%,#ffffff80,transparent),
+    radial-gradient(ellipse 30% 5% at 3% 53%,#ffffff69,transparent),
+    radial-gradient(ellipse 30% 7% at 92% 75%,#ffffff80,transparent),var(--sky);
+}
 .page{padding-bottom:var(--banner-space)}
+header{display:flex;align-items:center;gap:3cqw;padding:2.2cqw 4cqw;background:#fff}
+h1,h2,p{margin:0}
+h1{font-weight:800;font-size:5.7cqw;line-height:1.3}
+h2{font-size:3.4cqw;font-weight:500}
+svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.paw{width:7cqw;margin-left:auto;transform:rotate(12deg)}
+.avatar,.row:not(.ask)::before{
+  background:#eadbc6 url("./white-dog.webp") 44% 24%/212% auto no-repeat;
+  border-radius:50%;aspect-ratio:1;
+}
+.avatar{width:12.5cqw}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+main{padding:5cqw 3.4cqw 0}
+.row{position:relative;display:flex;align-items:flex-end;gap:1.1cqw;padding-left:11.2cqw;margin-bottom:3.6cqw}
+.row:not(.ask)::before{content:"";position:absolute;top:0;left:0;width:9.2cqw}
+.row:last-child{margin-bottom:0}
+time{color:#355979;font:500 clamp(10px,2.75cqw,12px)/1.2 Arial,sans-serif}
+p{position:relative;border-radius:5cqw;padding:2.05cqw 3.5cqw;background:white;font-size:clamp(14px,4.1cqw,18px);line-break:strict;overflow-wrap:anywhere}
+p::before{content:"";position:absolute;top:1.1cqw;left:-1.6cqw;width:3.8cqw;height:3cqw;background:inherit;clip-path:polygon(0 0,100% 18%,96% 100%,32% 56%)}
+.ask{flex-direction:row-reverse;padding-left:1cqw}
+.ask p{background:var(--mint)}
+.ask p::before{left:auto;right:-1.6cqw;transform:scaleX(-1)}
+.photo>img,.album{display:block;width:56cqw;border-radius:4.3cqw;overflow:hidden}
+img{object-fit:cover;display:block}
+.car{aspect-ratio:1.6;object-position:50% 39%}
+.dog{aspect-ratio:1.8;object-position:50% 26%}
+.album{display:flex;gap:2px;background:white;width:69cqw}
+.album img{width:calc(50% - 1px);aspect-ratio:0.67;object-position:50% 15%}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .row{animation:arrive linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+    @keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  }
+}
 .contact{
-  position:fixed;z-index:50;bottom:0;left:0;right:0;
-  width:100%;max-width:440px;margin:0 auto;
-  padding:0 clamp(14px,4.5vw,20px) var(--banner-bottom);
-  background:transparent;pointer-events:none;
+  position:fixed;z-index:10;bottom:0;inset-inline:0;
+  max-width:var(--width);margin:auto;pointer-events:none;
+  padding:0 clamp(10px,3vw,16px) var(--safe);
 }
-.line-button{
-  pointer-events:auto;min-height:var(--banner-height);border-radius:999px;
-  padding:0 44px;gap:9px;font-size:clamp(18px,4.8vw,20px);
-  font-weight:700;line-height:1.3;letter-spacing:.045em;
-  background:linear-gradient(110deg,#04b954,#009e4c);
-  box-shadow:0 4px 14px #001d1029;
-  transition:filter .16s ease;
+.contact a{
+  pointer-events:auto;display:grid;grid-template-columns:24px 1fr 24px;
+  align-items:center;text-align:center;text-decoration:none;
+  background:linear-gradient(115deg,#009b3e,#00803b);color:white;
+  border-radius:100px;padding:6px 5%;min-height:58px;
+  box-shadow:0 3px 12px #103a5629;
+  font-weight:750;font-size:clamp(17px,4.9vw,21px);letter-spacing:.02em;
 }
-.line-button:is(:hover,:active){filter:brightness(.93)}
-.line-button svg{width:22px;height:22px;stroke-width:1.8;flex:none}
-.line-button .chat{position:static}
-.line-button .arrow{right:20px;width:20px;height:20px}
-figcaption{display:none}.small-only{display:none}
-@media(max-width:340px){.small-only{display:block}}
-
+.contact small{display:block;font-size:clamp(11px,3.2vw,14px);font-weight:600}
+.contact a:is(:hover,:active){filter:brightness(.93)}
+.contact a:focus-visible{outline:3px solid #183b62;outline-offset:3px}
 </style>
 </head>
 <body>
 <div class="page">
-  <header class="signature"><a href="#top" aria-label="トラヴィス トップ">TRAVIS</a></header>
-  <main id="top">
-    <section class="opening" aria-labelledby="main-title">
-      <h1 id="main-title">これが、<br>おれの<br>普段の生活。</h1>
-      <p>車と愛犬と、<br>日々の暮らし。</p>
-    </section>
-    <section class="car-album" aria-label="レクサスLM">
-      <figure class="lm-photo"><img src="./life-lm-street.jpg" width="1200" height="800" alt="植え込みのそばに停まる黒いレクサスLMのイメージ写真" fetchpriority="high"></figure>
-      <figure class="seat-photo"><img src="./life-seat.jpg" width="1200" height="1200" alt="LMの後部座席のイメージ写真" loading="lazy"><figcaption>イメージ写真</figcaption></figure>
-    </section>
-    <section class="daily" aria-labelledby="daily-title">
-      <h2 id="daily-title">日常</h2>
-      <figure class="dog-photo"><img src="./life-dog.jpg" width="1200" height="1200" alt="自宅でくつろぐ愛犬のイメージ写真" loading="lazy"><figcaption>イメージ写真</figcaption></figure>
-      <figure class="home-photo"><img src="./life-home.jpg" width="1200" height="675" alt="落ち着いた自宅のインテリアのイメージ写真" loading="lazy"><figcaption>イメージ写真</figcaption></figure>
-    </section>
+  <header>
+    <div class="avatar"></div>
+    <div><h1>トラヴィス</h1><h2>トークで自己紹介</h2></div>
+    <svg class="paw" aria-hidden="true" viewBox="0 0 40 40">
+      <ellipse cx="6" cy="16" rx="4" ry="6" transform="rotate(-26 6 16)"/>
+      <ellipse cx="15" cy="9" rx="4" ry="6" transform="rotate(-10 15 9)"/>
+      <ellipse cx="25" cy="9" rx="4" ry="6" transform="rotate(10 25 9)"/>
+      <ellipse cx="34" cy="16" rx="4" ry="6" transform="rotate(26 34 16)"/>
+      <path d="M8 29 Q10 25 15 21 Q20 16 25 21 Q32 27 32 31 C32 40 24 34 20 34 S5 40 8 29Z"/>
+    </svg>
+  </header>
+  <main aria-label="トラヴィスの自己紹介トーク">
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>元居酒屋店員のトラヴィスです</p><time aria-hidden="true">19:02</time></div>
+    <div class="row ask"><span class="sr">質問：</span><p>今は何乗ってるの？</p><time aria-hidden="true">19:02</time></div>
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>ランボとLM！</p><time aria-hidden="true">19:03</time></div>
+    <div class="row photo"><span class="sr">トラヴィス：</span><img class="car" src="./orange-car.webp" alt="オレンジのランボルギーニと手元のキー"><time aria-hidden="true">19:03</time></div>
+    <div class="row ask"><span class="sr">質問：</span><p>ランボ！？運転してみたい笑</p><time aria-hidden="true">19:03</time></div>
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>俺も笑</p><time aria-hidden="true">19:04</time></div>
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>実は免許ないんだよね</p><time aria-hidden="true">19:04</time></div>
+    <div class="row ask"><span class="sr">質問：</span><p>じゃあいつもどこ座ってんの？笑</p><time aria-hidden="true">19:04</time></div>
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>ランボは助手席、<br>LMは後ろが定位置笑</p><time aria-hidden="true">19:04</time></div>
+    <div class="row photo"><span class="sr">トラヴィス：</span><div class="album"><img src="./passenger.webp" alt="ランボの助手席からの眺め"><img src="./lm-passenger.webp" alt="LMの後部座席に座るトラヴィス"></div><time aria-hidden="true">19:04</time></div>
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>ちなみに、こいつと暮らしてる</p><time aria-hidden="true">19:05</time></div>
+    <div class="row photo"><span class="sr">トラヴィス：</span><img class="dog" src="./white-dog.webp" alt="ソファでくつろぐ白い愛犬"><time aria-hidden="true">19:05</time></div>
+    <div class="row ask"><span class="sr">質問：</span><p>かわいい！LINEでは何送ってるの？</p><time aria-hidden="true">19:05</time></div>
+    <div class="row reply"><span class="sr">トラヴィス：</span><p>普段の話とか、競艇の予想と<br>結果を送ってるよ</p><time aria-hidden="true">19:05</time></div>
   </main>
 </div>
 <footer class="contact">
-  <a class="line-button" href="https://lin.ee/YRAiTYb" target="_blank" rel="noopener noreferrer">
-    <svg class="chat" aria-hidden="true" viewBox="0 0 24 24">
-      <path d="M21.5 11.2c0 4.6-4.3 8.2-9.5 8.2-1 0-2-.1-3-.4l-5 2 1.2-4.1a7.5 7.5 0 0 1-2.7-5.7C2.5 6.6 6.8 3 12 3s9.5 3.6 9.5 8.2Z"/>
-      <path d="M8 11.3h.01M12 11.3h.01M16 11.3h.01" stroke-width="2.4"/>
-    </svg>
-    <span>LINEで話す</span>
-    <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>
+  <a href="https://lin.ee/YRAiTYb" target="_blank" rel="noopener noreferrer">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21.5 11.2c0 4.6-4.3 8.2-9.5 8.2-1 0-2-.1-3-.4l-5 2 1.2-4.1a7.5 7.5 0 0 1-2.7-5.7C2.5 6.6 6.8 3 12 3s9.5 3.6 9.5 8.2Z"/></svg>
+    <span>タップしてLINE追加<small>20歳未満は不可</small></span>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>
   </a>
 </footer>
 </body>
